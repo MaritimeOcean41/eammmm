@@ -1,0 +1,141 @@
+a, label, input {
+  font-family: "Poppins", sans-serif;
+}
+
+section.container {
+  width: 94vw;
+  height: calc(84vh - 6vw);
+  padding: 3vw 3vw 3vw 3vw;
+}
+section.container div.exam div.info {
+  background-color: #ccc;
+  position: relative;
+  width: 85vw;
+  min-height: calc(10vh - 6vw);
+  border: 2vw solid #bbb;
+  border-radius: 5vw;
+  padding-top: 2vw;
+  padding-left: 5vw;
+  box-shadow: 10px 10px 10px #ccc;
+  z-index: 1;
+}
+section.container div.exam div.info div.title {
+  position: relative;
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+}
+section.container div.exam div.info div.title a.title {
+  color: #222;
+  font-size: 12em;
+  line-height: 100%;
+  font-weight: 900;
+  align-self: center;
+}
+section.container div.exam div.info div.title span {
+  color: rgb(46, 156, 46);
+  font-size: 10em;
+}
+section.container div.exam div.info div.desc {
+  position: relative;
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+}
+section.container div.exam div.info div.desc a.info {
+  color: #333;
+  font-size: 6em;
+  line-height: 100%;
+  align-self: center;
+}
+section.container div.exam div.info span {
+  color: #333;
+  font-size: 8em;
+}
+section.container div.exam div.option {
+  background-color: #eee;
+  position: relative;
+  display: block;
+  top: -5vw;
+  width: calc(90% - 9vw);
+  text-align: start;
+  border: 2vw solid #ddd;
+  border-top: none;
+  border-radius: 0 0 5vw 5vw;
+  padding: 7vw 5vw 2vw 5vw;
+  justify-content: space-between;
+  box-shadow: 10px 10px 10px #ccc;
+  opacity: 0;
+  clip-path: inset(0 0 100% 0);
+}
+section.container div.exam div.option div.item {
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: 6em;
+  justify-content: space-between;
+}
+section.container div.exam div.option label, section.container div.exam div.option input {
+  font-size: 4em;
+  outline: none;
+}
+section.container div.exam div.option label p, section.container div.exam div.option input p {
+  display: inline;
+  font-size: 0.85em;
+}
+section.container div.exam div.option input {
+  background-color: #fff;
+  border: 2px solid #ccc;
+}
+section.container div.exam div.option div {
+  display: inline-block;
+  width: 12vw;
+  height: 5vw;
+}
+section.container div.exam div.option div input#check {
+  position: absolute;
+  display: inline-block;
+  width: 12vw;
+  height: 6vw;
+  opacity: 0;
+  z-index: 1;
+}
+section.container div.exam div.option div span.slider {
+  background-color: rgb(243, 60, 60);
+  position: absolute;
+  display: inline-block;
+  cursor: pointer;
+  width: 12vw;
+  height: 6vw;
+  border-radius: 6vw;
+  transition: 0.4s;
+}
+section.container div.exam div.option div span.slider::before {
+  content: " ";
+  background-color: #ddd;
+  position: absolute;
+  display: inline-block;
+  width: 6vw;
+  height: 6vw;
+  border-radius: 50%;
+  transition: 0.4s;
+}
+section.container div.exam div.option div input#check:checked + span.slider {
+  background-color: rgb(46, 156, 46);
+}
+section.container div.exam div.option div input#check:checked + span.slider::before {
+  margin-left: 6vw;
+  transition: 0.4s;
+}
+section.container div.exam div.option select#drop {
+  width: 18vw;
+  font-size: 3em;
+  font-weight: 600;
+}
+section.container div.exam div.option input#num, section.container div.exam div.option input#time {
+  width: 18vw;
+}
+section.container div.exam.show div.option {
+  opacity: 1;
+  clip-path: none;
+}/*# sourceMappingURL=chat.css.map */

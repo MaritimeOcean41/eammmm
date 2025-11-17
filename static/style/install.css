@@ -1,0 +1,16 @@
+@import url("https://maritimeocean41.github.io/fonts/main.css");
+.header li {
+  display: block;
+  width: 15%;
+  height: 70%;
+  font-family: "Poppins", sans-serif;
+  font-size: 1.3em;
+  color: #fff;
+  text-align: center;
+  align-items: center;
+  cursor: pointer;
+  transition: background-color 0.5s;
+}
+.header li:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+}/*# sourceMappingURL=install.css.map */

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Home</title>
+        <meta name="viewport" content="width=device-width, initial-scale=0.3, maximum-scale=1, user-scalable=yes">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+        <link rel="stylesheet" href="/www/static/style/style.css">
+        <link rel="manifest" href="/manifest.json" />
+    </head>
+    <body>
+        <section class="header">
+            <li class="profile menu_btn"><span class="material-symbols-outlined">account_circle</span></li>
+            <li class="config menu_btn"><span class="material-symbols-outlined">settings</span></li>
+        </section>
+
+        <section class="container">
+            <div class="inp">
+                <a class="text">O que você quer <i>estudar hoje?</i></a>
+                <form action="/templates/chat/index.html" method="POST">
+                    <input type="text" name="msg" placeholder="Como você quer sua prova?" />
+                    <li class="bookmarks"><i>Ver provas anteriores...</i></li>
+                </form>
+            </div>
+        </section>
+
+        <section class="footer">
+            <li class="home menu_btn selected"><span class="material-symbols-outlined">home</span></li>
+            <li class="chat menu_btn"><span class="material-symbols-outlined">chat</span></li>
+            <li class="calendar menu_btn"><span class="material-symbols-outlined">calendar_today</span></li>
+            <li class="exam menu_btn"><span class="material-symbols-outlined">bookmarks</span></li>
+            <li class="profile menu_btn"><span class="material-symbols-outlined">account_circle</span></li>
+        </section>
+        <script src="/static/script/script.js"></script>
+        <script src="/static/script/home.js"></script>
+    </body>
+</html>

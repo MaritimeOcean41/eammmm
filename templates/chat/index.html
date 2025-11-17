@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>A</title>
+        <meta name="viewport" content="width=device-width, initial-scale=0.3, maximum-scale=1, user-scalable=yes">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+        <link rel="stylesheet" href="/static/style/style.css">
+        <link rel="stylesheet" href="/static/style/chat.css">
+        <link rel="manifest" href="/manifest.json" />
+        <script type="module" src="/static/script/animate.js"></script>
+    </head>
+    <body>
+        <section class="header">
+            <li class="home menu_btn"><span class="material-symbols-outlined">arrow_back</span></li>
+            <li class="profile menu_btn"><span class="material-symbols-outlined">account_circle</span></li>
+        </section>
+
+        <section class="container">
+            <div class="exam show" id="enem">
+                <div class="info">
+                    <div class="title">
+                        <a class="title">Enem</a>
+                        <span class="material-symbols-outlined start_exam" id="enem">play_arrow</span>
+                    </div>
+                    <div class="desc">
+                        <a class="info">xx.xxx questões!</a>
+                        <span class="material-symbols-outlined show_more" id="enem">arrow_drop_down</span>
+                    </div>
+                </div>
+
+                <!-- options_menu -->
+                <div class="option" id="enem">
+                    <div class="item">
+                        <label for="cn">Ciências da Natureza</label>
+                        <div>
+                            <input id="check" name="cn" type="checkbox" checked>
+                            <span class="slider"></span>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <label for="ch">Ciências Humanas</label>
+                        <div>
+                            <input id="check" name="ch" type="checkbox" checked>
+                            <span class="slider"></span>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <label for="mt">Matemática</label>
+                        <div>
+                            <input id="check" name="mt" type="checkbox" checked>
+                            <span class="slider"></span>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <label for="ln">Linguagens</label>
+                        <div>
+                            <input id="check" name="ln" type="checkbox" checked>
+                            <span class="slider"></span>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <label for="opcional">Língua Estrangeira</label>
+                        <select id="drop" name="opcional">
+                            <option value="null">-</option>
+                            <option value="5">Inglês</option>
+                            <option value="6">Espanhol</option>
+                        </select>
+                    </div>
+                    <div class="item">
+                        <label for="question_num">Número de Questões</label>
+                        <input id="num" type="number" min="1" step="1" placeholder="00" value="90">
+                    </div>
+                    <div class="item">
+                        <label for="time">Tempo <p>(00:00 = Sem Limite)</p></label>
+                        <input id="time" type="time" placeholder="00:00" value="05:00">
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="footer">
+            <li class="home menu_btn"><span class="material-symbols-outlined">home</span></li>
+            <li class="chat menu_btn selected"><span class="material-symbols-outlined">chat</span></li>
+            <li class="calendar menu_btn"><span class="material-symbols-outlined">calendar_today</span></li>
+            <li class="exam menu_btn"><span class="material-symbols-outlined">bookmarks</span></li>
+            <li class="profile menu_btn"><span class="material-symbols-outlined">account_circle</span></li>
+        </section>
+        <script type="module" src="/static/script/chat.js"></script>
+        <script src="/static/script/script.js"></script>
+    </body>
+</html>

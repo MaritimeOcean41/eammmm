@@ -1,0 +1,8 @@
+{
+    "0": ["ciencias-natureza.json", null],
+    "1": ["ciencias-humanas.json", null],
+    "2": ["matematica.json", null],
+    "3": ["portugues.json", null],
+    "5": ["ingles.json", 5],
+    "6": ["espanhol.json", 5]
+}

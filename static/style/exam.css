@@ -1,0 +1,199 @@
+.header {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 1;
+}
+.header li.timer {
+  color: #eee;
+  font-size: 6em;
+  font-weight: 600;
+  font-family: "Poppins", sans-serif;
+}
+
+.container {
+  margin-top: 8vh;
+  width: 93vw;
+  padding-top: 3vw;
+  padding-left: 3vw;
+  padding-right: 4vw;
+  height: 200vh;
+}
+.container div.question {
+  background-color: #ddd;
+  position: relative;
+  width: calc(100% - 6vw);
+  text-align: start;
+  border-radius: 3vw;
+  margin-bottom: 5vw;
+  padding: 3vw;
+  box-shadow: 15px 15px 15px #ccc;
+}
+.container div.question a, .container div.question label {
+  font-size: 3.5em;
+  font-family: "Poppins", sans-serif;
+}
+.container div.question a.title {
+  font-weight: 600;
+  padding: 3vw;
+}
+.container div.question img {
+  width: 100%;
+  padding-top: 3vw;
+  padding-bottom: 3vw;
+}
+.container div.question div.alternatives {
+  width: 100%;
+  margin-top: 1vw;
+}
+.container div.question div.alternatives input {
+  width: 3.5em;
+  height: 3.5em;
+  margin-top: 3vw;
+}
+.container div.question div.alternatives label {
+  width: 100%;
+  margin-left: 2vw;
+}
+.container div.question div.alternatives img {
+  width: 75%;
+}
+.container div.question.correto {
+  background-color: rgba(66, 189, 49, 0.75);
+}
+.container div.question.errado {
+  background-color: rgba(238, 71, 71, 0.75);
+}
+.container div.submit {
+  display: flex;
+  width: 100%;
+  padding-bottom: calc(8vh + 3vw);
+  justify-content: space-between;
+}
+.container div.submit button {
+  height: 10vh;
+  border: 1px solid #ccc;
+  color: #eee;
+  border-radius: 3vw;
+  box-shadow: 15px 15px 15px #ccc;
+}
+.container div.submit button.finish {
+  background-color: rgb(238, 71, 71);
+  width: 55vw;
+  font-size: 5em;
+  font-weight: 600;
+}
+.container div.submit button.pause {
+  background-color: rgb(238, 199, 71);
+  width: 35vw;
+  font-size: 1.5em;
+}
+.container div.submit button.pause span {
+  position: relative;
+  display: block;
+  width: 100%;
+}
+
+.footer {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  z-index: 1;
+}
+
+.popups {
+  background-color: rgba(0, 0, 0, 0.5);
+  position: fixed;
+  display: none;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+}
+.popups div {
+  background-color: #ddd;
+  position: absolute;
+  display: none;
+  top: 50%;
+  left: 50%;
+  width: 85vw;
+  height: 20vh;
+  font-family: "Poppins", sans-serif;
+  border-radius: 3vw;
+  transform: translate(-50%, -75%);
+  padding: 3vw;
+}
+.popups div a.text {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 10vh;
+  font-size: 7.5em;
+  color: #222;
+  text-align: center;
+  font-weight: 600;
+  line-height: 10vh;
+}
+.popups div div.opt {
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: 10vh;
+  justify-content: space-between;
+}
+.popups div div.opt button {
+  height: 100%;
+  border-radius: 2vw;
+  border-style: none;
+  outline: none;
+  color: #eee;
+  font-weight: 600;
+  font-size: 4em;
+}
+.popups div div.opt button#finish {
+  background-color: rgb(238, 71, 71);
+}
+.popups div div.opt button#pause {
+  background-color: rgb(238, 199, 71);
+}
+.popups div div.opt button#continue {
+  background-color: rgb(66, 189, 49);
+}
+.popups div div.opt button#redo {
+  background-color: rgb(238, 199, 71);
+}
+.popups div div.opt button#back {
+  background-color: rgb(238, 71, 71);
+}
+.popups div.finish_timer button#finish {
+  width: 55%;
+  font-size: 4.5em;
+}
+.popups div.finish_timer button#continue {
+  width: 42%;
+}
+.popups div.finish_sure button#finish {
+  width: 60%;
+}
+.popups div.finish_sure button#continue {
+  width: 38%;
+}
+.popups div.start_cotinue button#continue {
+  width: 70%;
+}
+.popups div.start_cotinue button#redo {
+  width: 28%;
+}
+.popups div.start button#continue, .popups div.pause_sure button#continue {
+  width: 70%;
+}
+.popups div.start button#back, .popups div.pause_sure button#back {
+  width: 28%;
+}
+.popups div.show {
+  display: block;
+}
+
+.popups.show {
+  display: block;
+}/*# sourceMappingURL=exam.css.map */

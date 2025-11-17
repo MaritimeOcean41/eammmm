@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>A</title>
+        <meta name="viewport" content="width=device-width, initial-scale=0.3, maximum-scale=1, user-scalable=yes">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+        <link rel="stylesheet" href="/static/style/style.css">
+        <link rel="stylesheet" href="/static/style/exam.css">
+        <link rel="manifest" href="/manifest.json" />
+        <script type="module" src="/static/script/animate.js"></script>
+    </head>
+    <body>
+        <section class="header">
+            <li class="home menu_btn"><span class="material-symbols-outlined">arrow_back</span></li>
+            <li class="timer">00:00</li>
+            <li class="profile menu_btn"><span class="material-symbols-outlined">account_circle</span></li>
+        </section>
+
+        <section class="container">
+            <div class="exam">
+            </div>
+            <div class="submit">
+                <button class="finish">Terminar Prova</button>
+                <button class="pause"><span class="material-symbols-outlined">pause</span></button>
+            </div>
+        </section>
+
+        <section class="popups show">
+            <div class="finish_timer pop">
+                <a class="text">O Tempo Acabou</a>
+                <div class="opt">
+                    <button id="finish">Finalizar</button>
+                    <button id="continue">Permanecer</button>
+                </div>
+            </div>
+            <div class="finish_sure pop">
+                <a class="text">Tem Certeza?</a>
+                <div class="opt">
+                    <button id="finish">Finalizar</button>
+                    <button class="runTime" id="continue">Permanecer</button>
+                </div>
+            </div>
+            <div class="pause_sure pop">
+                <a class="text">O Tempo Está Pausado</a>
+                <div class="opt">
+                    <button class="runTime" id="continue">Retomar</button>
+                    <button id="back">Sair</button>
+                </div>
+            </div>
+            <div class="start_cotinue pop"> <!-- Adicionar Futuramente -->
+                <a class="text">Deseja Continuar?</a>
+                <div class="opt">
+                    <button class="runTime" id="continue">Iniciar</button>
+                    <button id="redo">Reiniciar</button>
+                </div>
+            </div>
+            <div class="start pop show">
+                <a class="text">Deseja Começar?</a>
+                <div class="opt">
+                    <button class="runTime" id="continue">Iniciar</button>
+                    <button id="back">Voltar</button>
+                </div>
+            </div>
+        </section>
+        
+        <section class="footer">
+            <li class="home menu_btn"><span class="material-symbols-outlined">home</span></li>
+            <li class="chat menu_btn"><span class="material-symbols-outlined">chat</span></li>
+            <li class="calendar menu_btn"><span class="material-symbols-outlined">calendar_today</span></li>
+            <li class="exam menu_btn selected"><span class="material-symbols-outlined">bookmarks</span></li>
+            <li class="profile menu_btn"><span class="material-symbols-outlined">account_circle</span></li>
+        </section>
+        <script type="module" src="/static/script/exam.js"></script>
+        <script src="/static/script/script.js"></script>
+    </body>
+</html>
